@@ -12,9 +12,9 @@ export default function ImprintPage() {
       <p className="text-foreground font-medium">Information pursuant to § 5 TMG</p>
 
       <div>
-        <p className="text-foreground font-medium">lottaprojects - Martino Klapez</p>
-        <p>Brückenstraße 7</p>
-        <p>60594 Frankfurt am Main</p>
+        <p className="text-foreground font-medium">lottaprojects</p>
+        <p>Neue Mainzer Str. 84</p>
+        <p>60311 Frankfurt am Main</p>
       </div>
 
       <div>
@@ -34,9 +34,9 @@ export default function ImprintPage() {
         <p className="text-foreground font-medium">
           Responsible for content pursuant to § 18 Abs. 2 MStV
         </p>
-        <p>lottaprojects - Martino Klapez</p>
-        <p>Brückenstraße 7</p>
-        <p>60594 Frankfurt am Main</p>
+        <p>lottaprojects</p>
+        <p>Neue Mainzer Str. 84</p>
+        <p>60311 Frankfurt am Main</p>
       </div>
 
       <div>
