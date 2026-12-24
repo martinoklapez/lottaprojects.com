@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import { PageShell } from "@/components/page-shell";
 
 export const metadata: Metadata = {
-  title: "Imprint — lottaprojects",
   description: "Legal information and contact details for lottaprojects.",
 };
 

@@ -3,9 +3,9 @@ import { Footer } from "@/components/footer";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "lottaprojects — Product Studio",
+  title: "lottaprojects",
   description:
-    "lottaprojects is an independent consumer app studio in Frankfurt, Germany. We build and grow our own apps, used by 500,000+ people.",
+    "An independent consumer app studio in Frankfurt, Germany. Consumer apps with distribution in their DNA.",
 };
 
 export default function RootLayout({

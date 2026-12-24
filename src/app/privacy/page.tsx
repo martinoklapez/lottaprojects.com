@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import { PageShell } from "@/components/page-shell";
 
 export const metadata: Metadata = {
-  title: "Privacy Policy — lottaprojects",
   description: "Privacy policy for the lottaprojects.com website.",
 };
 
