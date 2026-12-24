@@ -5,7 +5,7 @@ import "./globals.css";
 export const metadata: Metadata = {
   title: "lottaprojects — Product Studio",
   description:
-    "lottaprojects is a product studio in Frankfurt, Germany. We build and grow apps — trusted by 500,000+ users.",
+    "lottaprojects is an independent consumer app studio in Frankfurt, Germany. We build and grow our own apps, used by 500,000+ people.",
 };
 
 export default function RootLayout({

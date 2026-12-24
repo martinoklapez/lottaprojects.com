@@ -9,7 +9,7 @@ export function PageShell({
 }) {
   return (
     <div className="bg-background flex-1">
-      <main className="flex-1 py-20 sm:py-24">
+      <main className="flex-1 py-14 sm:py-16">
         <div className="mx-auto max-w-2xl px-4 sm:px-8 lg:px-12">
           <Logo className="mb-8" />
           <h1 className="text-foreground mb-8 text-3xl font-semibold tracking-tight sm:text-4xl">
